@@ -2,48 +2,47 @@
 
 # 🙋‍♂️ • Thomas Conchon (@Lecloow)
 
-💻 **Aspiring Software Engineer** passionate about open source, clean design, and high-performance systems.  
+💻 **Computer Science Student & Aspiring Software Engineer**
+passionate about open source, clean design, and efficient systems.
 
-17 year old MP2I student 🇫🇷
+18 year-old mathematics and computer science student in a French classe préparatoire (MP2I) 🇫🇷
 
-Currently doing the “100 Days of SwiftUI” challenge and learning from Stanford’s CS193p course.
+Interested in algorithms, quantum computing, neural networks, and the mathematical foundations of computer science.
 
-Learning how to create an artificial neural network from scratch.
-
-*“Code is like humor. When you have to explain it, it’s bad.”* - Cory House
+I love building software from scratch and understanding how things work under the hood.
 
 love cars, love tech, ~~love life~~ **Forza Ferrari ❤️‍🩹**
 
-# 💻 • Projects
+# 💻 • My projects
 
-### ❤️ • [Affinities](https://github.com/lecloow/affinities) - Comite de promo 2026
+### ❤️ • [Affinities](https://github.com/lecloow/affinities) | Comité de promo 2026 (biggest project)
 
-One of my biggest projects.
-You can find a demo here: https://comitedepromo2026.fr
+A full-stack matchmaking (for fun) platform built for a Valentine's Day school event, connecting over 330 students through a compatibility-based matching system.
 
-* **Role**: FullStack (Solo) Developer and Designer
-* **Stack**: Golang and React
-* **Impact**: A website made for a Saint Valentin event, used by 300 students. The goal was to create connections between students.
+* Solo developer and designer
+* Go, React & PostgreSQL
+* https://comitedepromo2026.fr
 
-### 🦋 • [Papillon](https://github.com/PapillonApp/Papillon) - The Open Source School App
+### 🦋 • [Papillon](https://github.com/PapillonApp/Papillon) | Contributor
 
-“Helping students survive school chaos 🦋”
+An open-source alternative to proprietary French school platforms, used by over a million students.
 
-* **Role**: Contributor 
-* **Stack**: TypeScript, React Native
-* **Impact**: Non-official alternative to proprietary French school management apps (Pronote/École Directe), serving over a million students.
+### 📋 • [Kómma](https://github.com/Lecloow/Komma)
 
-### 📋 • [Kómma](https://github.com/Lecloow/Komma) - The ultimate app to study
+An experimental SwiftUI task manager originally developed for the Swift Student Challenge 2026.
 
-A simple todo list in SwiftUI.
-* **Role**: FullStack (Solo) Developer and Designer
-* **Stack**: SwiftUI
+### 🧮 • [Algorithms](https://github.com/Lecloow/Visualize-Algorithms)
 
-### 🧮 • [Algorithms](https://github.com/Lecloow/Visualize-Algorithms) - A visualization of algorithms
-A SwiftUI app to visualize algorithms easily.
+An interactive iOS application exploring algorithms through visual representations of their execution.
+* Solo Developer
 
-* **Role**: Solo Developer 
-* **Stack**: SwiftUI
+# 🔬 • Currently exploring
+
+- Quantum computing and quantum algorithms
+  (building a classical simulator of Grover's algorithm in Rust)
+- Information theory and computational complexity
+- Functional programming with OCaml
+- Low-level programming and memory management in C
 
 # ⚙️ • tools & languages
 
@@ -55,31 +54,31 @@ Xcode – my go-to for Apple ecosystem projects.
 
 JetBrains IDEs – Used a lot but replaced by Zed.
 
-Vscode - meh, we survive.
+VScode - meh, we survive.
 
 ## 🔠 • languages
 
-Swift ❤️ - my GOAT, the language I use for all my projects (main)
+**Swift** ❤️ - my GOAT, the language I use for all my projects (⭐⭐⭐⭐∙)
 
-Python 🐍 - goated OOP + are you even a software dev if you don't know python? (main)
+**Go**  — C speed, Python simplicity. What else? (⭐⭐⭐⭐∙)
 
-Go 🚀 — C speed, Python simplicity. What else? (fluent)
+~~Javascript~~ **Typescript** - we should nuke javascript in favor of typescript (⭐⭐⭐∙∙)
 
-HTML and CSS ⚡ - it just works
+**C** - Segmentation fault (core dumped) is my nightmare (⭐⭐∙∙∙)
 
-Typescript 💎 - we should nuke javascript in favor of typescript (learning)
+**OCaml** - Who needs loops when you have recursion? 
 
-C & C++ 💻 - Want to learn
+**Rust** 🦀 - Super fast and cool language (⭐∙∙∙∙)
 
-Rust 🦀 - Want to learn
+**Python** 🐍 - Great for machine learning (⭐⭐⭐∙∙)
+
+<sub>**yes** i rated my own proficiency, **yes** it's like marking my own work</sub>
 
 # 💬 • Let’s collaborate
 
 Feel free to reach out for collaboration or discussion!
 
-GitHub: Lecloow
-
-🧭 *“Great engineers don’t just write code — they design systems that last.”*
+<sub>if you made it down here, go build something cool today.</sub>
 
 <div align='center'>
 
@@ -87,7 +86,7 @@ GitHub: Lecloow
     <picture>
       <source media="(prefers-color-scheme: dark)" 
               srcset="https://github-readme-stats.vercel.app/api/top-langs?username=lecloow&show_icons=true&locale=en&layout=compact&theme=dark">
-      <img alt="Lecloows's Top Languages" 
+      <img alt="Lecloow's Top Languages" 
            src="https://github-readme-stats.vercel.app/api/top-langs?username=lecloow&show_icons=true&locale=en&layout=compact&theme=default">
     </picture>
   </a>
@@ -96,7 +95,7 @@ GitHub: Lecloow
     <picture>
       <source media="(prefers-color-scheme: dark)" 
            srcset="https://github-stats-extended.vercel.app/api?username=lecloow">
-      <img alt="Lecloows's Github Stats" 
+      <img alt="Lecloow's Github Stats" 
            src="https://github-stats-extended.vercel.app/api?username=lecloow">
     </picture>
   </a>
@@ -105,7 +104,7 @@ GitHub: Lecloow
     <picture>
       <source media="(prefers-color-scheme: dark)" 
               srcset="https://github-profile-trophy.vercel.app/?username=lecloow&theme=dark">
-      <img alt="Lecloows's Trophy" 
+      <img alt="Lecloow's Trophy" 
            src="https://github-profile-trophy.vercel.app/?username=lecloow&theme=dark">
     </picture>
   </a>
@@ -114,7 +113,7 @@ GitHub: Lecloow
     <picture>
       <source media="(prefers-color-scheme: dark)" 
               srcset="https://github-readme-streak-stats.herokuapp.com/?user=lecloow&theme=dark">
-      <img alt="Lecloows's Streak" 
+      <img alt="Lecloow's Streak" 
            src="https://github-readme-streak-stats.herokuapp.com/?user=lecloow&theme=default">
     </picture>
   </a>
